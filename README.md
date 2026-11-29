@@ -2,7 +2,7 @@
 
 **Curated prompt library for faceless creators. $15 one-time.**
 
-[Buy →](https://buy.stripe.com/28E00j0E15qqbiS0KYf7i00) · [All TGE SC. tools](https://tgescllc.netlify.app/)
+[Buy →](https://buy.stripe.com/28E00j0E15qqbiS0KYf7i00) · [Buy on Ko-fi →](https://ko-fi.com/s/a047b4d8b7) · [All TGE SC. tools](https://tgescllc.pages.dev/)
 
 Structured, tested prompt sets so you are not starting from a blank page. PDF emailed after Stripe checkout.
 
@@ -23,6 +23,6 @@ Structured, tested prompt sets so you are not starting from a blank page. PDF em
 | [TGE Ops Agent](https://buy.stripe.com/8x228r3Qdg54biSbpCf7i01) | $34/mo | [Subscribe](https://buy.stripe.com/8x228r3Qdg54biSbpCf7i01) |
 | [Prompt Vault](https://buy.stripe.com/28E00j0E15qqbiS0KYf7i00) | $15 once | [Buy](https://buy.stripe.com/28E00j0E15qqbiS0KYf7i00) |
 
-Shop: https://tgescllc.netlify.app/ · Support: tgerd101010@gmail.com · Catalog repo: https://github.com/skip606/TGE-SC
+Shop: https://tgescllc.pages.dev/ · Support: tgerd101010@gmail.com · Catalog repo: https://github.com/skip606/TGE-SC
 
 Built by R.D. Hodges, U.S. Navy veteran / TGE Collective LLC. Local-first. No telemetry.
